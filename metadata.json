@@ -1,0 +1,8 @@
+{
+  "name": "markai",
+  "description": "一款全功能的 AI 應用程式，包含聊天機器人、文字摘要、圖片產生、待辦事項清單和天氣助理。使用 React 和 Gemini API 建立。",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
